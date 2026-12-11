@@ -1,0 +1,6 @@
+# Real secrets: never commit
+.env
+.env.*
+
+# ...but DO commit the template with fake values
+!.env.example
