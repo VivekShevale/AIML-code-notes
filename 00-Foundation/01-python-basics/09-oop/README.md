@@ -8,6 +8,7 @@
 - Inheritance: single, multilevel, multiple, `super()`, MRO
 - Polymorphism, operator overloading, dunder methods
 - Dataclasses
+- `__slots__`: fixed attributes, less memory
 
 ## Files
 | File | Covers |
@@ -19,6 +20,7 @@
 | [05_inheritance.py](05_inheritance.py) | Single, multilevel, multiple inheritance, `super()`, MRO |
 | [06_polymorphism_dunder.py](06_polymorphism_dunder.py) | Overriding, duck typing, operator overloading, dunder methods |
 | [07_dataclasses.py](07_dataclasses.py) | `@dataclass`, `field`, `default_factory`, `frozen`, `order` |
+| [08_slots.py](08_slots.py) | `__slots__`, no `__dict__`, memory savings, inheritance caveat, `dataclass(slots=True)` |
 
 ## Encapsulation vs Abstraction
 | | Encapsulation | Abstraction |

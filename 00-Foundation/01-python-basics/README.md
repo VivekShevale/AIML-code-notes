@@ -65,6 +65,7 @@ with a short explanation at the top and the expected output in comments.
 - Inheritance, `super()`
 - Polymorphism, operator overloading, dunder methods
 - Dataclasses
+- `__slots__`
 
 ### **10. Errors and Exceptions** → [10-exceptions](10-exceptions/)
 - `try` / `except` / `else` / `finally`, `raise`, custom exceptions
@@ -95,6 +96,32 @@ with a short explanation at the top and the expected output in comments.
 - `parametrize`, fixtures, `conftest.py`, `tmp_path`
 - Markers: `skip`, `skipif`, `xfail`, custom
 - Mocking with `monkeypatch`
+
+### **16. Enum** → [16-enum](16-enum/)
+- `Enum` basics, `auto()`, `@unique`, aliases
+- `StrEnum`, `IntEnum`, `Flag`
+- Enums in practice: methods, `match`-case, JSON, config choices
+
+### **17. functools** → [17-functools](17-functools/)
+- `partial`, `reduce`, `wraps`
+- `lru_cache` / `cache`, `cached_property`
+- `singledispatch`, `total_ordering`
+
+### **18. Copy: Shallow vs Deep** → [18-copy-shallow-vs-deep](18-copy-shallow-vs-deep/)
+- Assignment vs copy, `copy.copy`, `copy.deepcopy`
+- Copying custom objects
+- Common bugs: mutable default arguments, `[[0]*3]*3`, shared config
+
+### **19. Advanced Typing** → [19-advanced-typing](19-advanced-typing/)
+- `TypeVar`, generic functions and classes
+- `Protocol`, `Callable`
+- `Literal`, `Final`, `TypeAlias`, `@overload`
+
+### **20. sys, shutil, subprocess** → [20-sys-shutil-subprocess](20-sys-shutil-subprocess/)
+- `sys`: argv, path, exit codes, stdout/stderr
+- `shutil`: copy, move, delete trees, archives
+- `subprocess`: run commands safely, capture output, timeouts
+- Practice: backup script
 
 ## 🚀 How to Run
 ```sh
